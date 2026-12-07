@@ -79,7 +79,7 @@
                                                        "title":  "道志村役場",
                                                        "changed":  "2026-12-07",
                                                        "why":  "body",
-                                                       "hash":  "0ACF955D517657DD"
+                                                       "hash":  "DA02E67BF3DF8C04"
                                                    },
                   "http://www.vill.doshi.lg.jp/ka/info.php?if_id=89\u0026ka_id=1":  {
                                                                                         "code":  "200",
@@ -127,9 +127,9 @@
                                                                           "fails":  0,
                                                                           "kind":  "",
                                                                           "title":  "Reiki-Base インターネット版",
-                                                                          "changed":  "",
-                                                                          "why":  "",
-                                                                          "hash":  "329193146E1D7C46"
+                                                                          "changed":  "2026-12-07",
+                                                                          "why":  "body",
+                                                                          "hash":  "30D8A3EE33AFD11B"
                                                                       },
                   "http://www1.g-reiki.net/hakone/reiki_kana/kana_default.html":  {
                                                                                       "code":  "200",
@@ -684,7 +684,7 @@
                   "https://shimada.doboku.pref.shizuoka.jp/others/%E3%81%9D%E3%81%AE%E4%BB%96/":  {
                                                                                                       "code":  "503",
                                                                                                       "at":  "2026-12-07",
-                                                                                                      "fails":  44,
+                                                                                                      "fails":  45,
                                                                                                       "kind":  "",
                                                                                                       "title":  "よくあるお問い合わせ | 島田土木事務所",
                                                                                                       "changed":  "",
@@ -3477,9 +3477,9 @@
                                                                                          "fails":  0,
                                                                                          "kind":  "",
                                                                                          "title":  "",
-                                                                                         "changed":  "2026-12-03",
+                                                                                         "changed":  "2026-12-07",
                                                                                          "why":  "body",
-                                                                                         "hash":  "2A0451F4E1FB73DC"
+                                                                                         "hash":  "A112714E9AC9C6F4"
                                                                                      },
                   "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/7503.html":  {
                                                                                       "code":  "200",
@@ -3527,9 +3527,9 @@
                                                                                       "fails":  0,
                                                                                       "kind":  "",
                                                                                       "title":  "都市計画施設にかかる建築許可申請書(都市計画法53条) - 掛川市",
-                                                                                      "changed":  "2026-12-01",
+                                                                                      "changed":  "2026-12-07",
                                                                                       "why":  "body",
-                                                                                      "hash":  "3A4FD5F09C3798AE"
+                                                                                      "hash":  "DB4BB370E59EE571"
                                                                                   },
                   "https://www.city.kamakura.kanagawa.jp/dorochosa/daityou.html":  {
                                                                                        "code":  "200",
@@ -3694,7 +3694,7 @@
                   "https://www.city.kawasaki.jp/500/cmsfiles/contents/0000035/35933/kijyunjyoureioyobidoukaisetu_R8.7.pdf":  {
                                                                                                                                  "code":  "404",
                                                                                                                                  "at":  "2026-12-07",
-                                                                                                                                 "fails":  38,
+                                                                                                                                 "fails":  39,
                                                                                                                                  "kind":  "",
                                                                                                                                  "title":  "",
                                                                                                                                  "changed":  "",
@@ -4014,7 +4014,7 @@
                   "https://www.city.kofu.yamanashi.jp/shise/gaiyo/shicho/kaiken/r6/documents/20250207-5.pdf":  {
                                                                                                                    "code":  "404",
                                                                                                                    "at":  "2026-12-07",
-                                                                                                                   "fails":  39,
+                                                                                                                   "fails":  40,
                                                                                                                    "kind":  "",
                                                                                                                    "title":  "",
                                                                                                                    "changed":  "",
@@ -4044,7 +4044,7 @@
                   "https://www.city.kofu.yamanashi.jp/toshikekaku/machi/kekaku/kekan/documents/220506_huutitikushinnseigaido.pdf":  {
                                                                                                                                         "code":  "404",
                                                                                                                                         "at":  "2026-12-07",
-                                                                                                                                        "fails":  39,
+                                                                                                                                        "fails":  40,
                                                                                                                                         "kind":  "",
                                                                                                                                         "title":  "",
                                                                                                                                         "changed":  "",
@@ -4064,7 +4064,7 @@
                   "https://www.city.kofu.yamanashi.jp/toshikekaku/shise/shisaku/machi/toshi/documents/dai2syou3_1.pdf":  {
                                                                                                                              "code":  "404",
                                                                                                                              "at":  "2026-12-07",
-                                                                                                                             "fails":  39,
+                                                                                                                             "fails":  40,
                                                                                                                              "kind":  "",
                                                                                                                              "title":  "",
                                                                                                                              "changed":  "",
@@ -4757,9 +4757,9 @@
                                                                                     "fails":  0,
                                                                                     "kind":  "",
                                                                                     "title":  "し尿処理／沼津市",
-                                                                                    "changed":  "",
-                                                                                    "why":  "",
-                                                                                    "hash":  "C10AA597FD0ADF61"
+                                                                                    "changed":  "2026-12-07",
+                                                                                    "why":  "body",
+                                                                                    "hash":  "097CAD5CFCF41508"
                                                                                 },
                   "https://www.city.numazu.shizuoka.jp/shisei/jourei/yoko/pdf/kenchiku/kenchiku_010.pdf":  {
                                                                                                                "code":  "200",
@@ -4917,9 +4917,9 @@
                                                                                                                                  "fails":  0,
                                                                                                                                  "kind":  "",
                                                                                                                                  "title":  "小田原市 | 中間検査について",
-                                                                                                                                 "changed":  "2026-11-29",
+                                                                                                                                 "changed":  "2026-12-07",
                                                                                                                                  "why":  "body",
-                                                                                                                                 "hash":  "8ACFFEAD6CC9B2E1"
+                                                                                                                                 "hash":  "D26161DEDF9FBBA1"
                                                                                                                              },
                   "https://www.city.odawara.kanagawa.jp/field/c-planning/building/etc/k-kyoutei.html":  {
                                                                                                             "code":  "200",
@@ -5309,7 +5309,7 @@
                                                                                                  "title":  "地区計画とは - 島田市公式ホームページ",
                                                                                                  "changed":  "2026-12-07",
                                                                                                  "why":  "body",
-                                                                                                 "hash":  "E7DD5AD692B4F729"
+                                                                                                 "hash":  "C78EB9DA61A0FFAD"
                                                                                              },
                   "https://www.city.shimada.shizuoka.jp/gyosei-docs/kaihatukoui.html":  {
                                                                                             "code":  "200",
@@ -5319,7 +5319,7 @@
                                                                                             "title":  "開発許可制度の概要 - 島田市公式ホームページ",
                                                                                             "changed":  "2026-12-07",
                                                                                             "why":  "body",
-                                                                                            "hash":  "C27CAE5A06873D97"
+                                                                                            "hash":  "7D5A8FCFD6314C06"
                                                                                         },
                   "https://www.city.shimada.shizuoka.jp/gyosei-docs/KyokaShinsei53.html":  {
                                                                                                "code":  "200",
@@ -6367,9 +6367,9 @@
                                                                                                     "fails":  0,
                                                                                                     "kind":  "",
                                                                                                     "title":  "給水装置工事 横浜市",
-                                                                                                    "changed":  "2026-11-16",
+                                                                                                    "changed":  "2026-12-07",
                                                                                                     "why":  "body",
-                                                                                                    "hash":  "9D49C161D57FC801"
+                                                                                                    "hash":  "52E10C33098EE745"
                                                                                                 },
                   "https://www.city.yokohama.lg.jp/faq/kukyoku/kenchiku/kenchiku-bosai/20211013170048243.html":  {
                                                                                                                      "code":  "200",
@@ -6929,7 +6929,7 @@
                                                                    "title":  "都市基盤部 - 静岡県小山町（おやまちょう）公式ホームページ",
                                                                    "changed":  "2026-12-07",
                                                                    "why":  "body",
-                                                                   "hash":  "93FB0DB6C503C95C"
+                                                                   "hash":  "3EC1F1D9BF46F706"
                                                                },
                   "https://www.gis.pref.shizuoka.jp/?mc=02\u0026mp=101\u0026z=10":  {
                                                                                         "code":  "200",
@@ -7679,7 +7679,7 @@
                                                                                                    "title":  "山梨県／横川他4河川の「特定都市河川」及び「特定都市河川流域」の指定について",
                                                                                                    "changed":  "2026-12-07",
                                                                                                    "why":  "body",
-                                                                                                   "hash":  "CFF9B91F50E7EBE2"
+                                                                                                   "hash":  "5F395459974D6AF7"
                                                                                                },
                   "https://www.pref.yamanashi.jp/chisui/ryuikichisui/usuishintousogaikoui_kyokashinsei.html":  {
                                                                                                                    "code":  "200",
@@ -7689,7 +7689,7 @@
                                                                                                                    "title":  "山梨県／特定都市河川に係る雨水浸透阻害行為の許可申請について",
                                                                                                                    "changed":  "2026-12-07",
                                                                                                                    "why":  "body",
-                                                                                                                   "hash":  "3EB5EAF612C7FCF8"
+                                                                                                                   "hash":  "12C21DDE45156940"
                                                                                                                },
                   "https://www.pref.yamanashi.jp/documents/113481/202511takken_seigen_ichiran.pdf":  {
                                                                                                          "code":  "200",
@@ -8274,7 +8274,7 @@
                   "https://www.town.hayama.lg.jp/chousei/keikaku/3/5667.html":  {
                                                                                     "code":  "404",
                                                                                     "at":  "2026-12-07",
-                                                                                    "fails":  37,
+                                                                                    "fails":  38,
                                                                                     "kind":  "",
                                                                                     "title":  "葉山町まちづくり条例／葉山町",
                                                                                     "changed":  "",
@@ -10637,9 +10637,9 @@
                                                                                                                         "fails":  0,
                                                                                                                         "kind":  "",
                                                                                                                         "title":  "横浜市行政地図情報提供システム",
-                                                                                                                        "changed":  "2026-12-03",
+                                                                                                                        "changed":  "2026-12-07",
                                                                                                                         "why":  "body",
-                                                                                                                        "hash":  "BF9558447EEFCA29"
+                                                                                                                        "hash":  "0306A0A2E4AA876A"
                                                                                                                     },
                   "https://zushimap-zushicity.hub.arcgis.com/":  {
                                                                      "code":  "200",

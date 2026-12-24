@@ -684,7 +684,7 @@ window.LINK_STATUS = {
                   "https://shimada.doboku.pref.shizuoka.jp/others/%E3%81%9D%E3%81%AE%E4%BB%96/":  {
                                                                                                       "code":  "503",
                                                                                                       "at":  "2026-12-24",
-                                                                                                      "fails":  50,
+                                                                                                      "fails":  51,
                                                                                                       "kind":  "",
                                                                                                       "title":  "よくあるお問い合わせ | 島田土木事務所",
                                                                                                       "changed":  "",
@@ -3477,9 +3477,9 @@ window.LINK_STATUS = {
                                                                                          "fails":  0,
                                                                                          "kind":  "",
                                                                                          "title":  "",
-                                                                                         "changed":  "2026-12-09",
+                                                                                         "changed":  "2026-12-24",
                                                                                          "why":  "body",
-                                                                                         "hash":  "A112714E9AC9C6F4"
+                                                                                         "hash":  "81461C30C4D10A0E"
                                                                                      },
                   "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/7503.html":  {
                                                                                       "code":  "200",
@@ -3694,7 +3694,7 @@ window.LINK_STATUS = {
                   "https://www.city.kawasaki.jp/500/cmsfiles/contents/0000035/35933/kijyunjyoureioyobidoukaisetu_R8.7.pdf":  {
                                                                                                                                  "code":  "404",
                                                                                                                                  "at":  "2026-12-24",
-                                                                                                                                 "fails":  44,
+                                                                                                                                 "fails":  45,
                                                                                                                                  "kind":  "",
                                                                                                                                  "title":  "",
                                                                                                                                  "changed":  "",
@@ -3984,7 +3984,7 @@ window.LINK_STATUS = {
                   "https://www.city.kofu.yamanashi.jp/kenchikushido/machi/kenchiku/sedo/choki.html":  {
                                                                                                           "code":  "404",
                                                                                                           "at":  "2026-12-24",
-                                                                                                          "fails":  2,
+                                                                                                          "fails":  3,
                                                                                                           "kind":  "",
                                                                                                           "title":  "長期優良住宅の認定について／甲府市",
                                                                                                           "changed":  "2026-10-27",
@@ -4014,7 +4014,7 @@ window.LINK_STATUS = {
                   "https://www.city.kofu.yamanashi.jp/shise/gaiyo/shicho/kaiken/r6/documents/20250207-5.pdf":  {
                                                                                                                    "code":  "404",
                                                                                                                    "at":  "2026-12-24",
-                                                                                                                   "fails":  45,
+                                                                                                                   "fails":  46,
                                                                                                                    "kind":  "",
                                                                                                                    "title":  "",
                                                                                                                    "changed":  "",
@@ -4044,7 +4044,7 @@ window.LINK_STATUS = {
                   "https://www.city.kofu.yamanashi.jp/toshikekaku/machi/kekaku/kekan/documents/220506_huutitikushinnseigaido.pdf":  {
                                                                                                                                         "code":  "404",
                                                                                                                                         "at":  "2026-12-24",
-                                                                                                                                        "fails":  45,
+                                                                                                                                        "fails":  46,
                                                                                                                                         "kind":  "",
                                                                                                                                         "title":  "",
                                                                                                                                         "changed":  "",
@@ -4064,7 +4064,7 @@ window.LINK_STATUS = {
                   "https://www.city.kofu.yamanashi.jp/toshikekaku/shise/shisaku/machi/toshi/documents/dai2syou3_1.pdf":  {
                                                                                                                              "code":  "404",
                                                                                                                              "at":  "2026-12-24",
-                                                                                                                             "fails":  45,
+                                                                                                                             "fails":  46,
                                                                                                                              "kind":  "",
                                                                                                                              "title":  "",
                                                                                                                              "changed":  "",
@@ -4427,9 +4427,9 @@ window.LINK_STATUS = {
                                                                                                                "fails":  0,
                                                                                                                "kind":  "",
                                                                                                                "title":  "地域地区 | 南足柄市",
-                                                                                                               "changed":  "2026-11-27",
+                                                                                                               "changed":  "2026-12-24",
                                                                                                                "why":  "body",
-                                                                                                               "hash":  "6A18CCE9BBB045BE"
+                                                                                                               "hash":  "5753FC2EB0E6F33F"
                                                                                                            },
                   "https://www.city.minamiashigara.kanagawa.jp/business/toshi/keikaku/chiku_keikaku.html":  {
                                                                                                                 "code":  "200",
@@ -4667,9 +4667,9 @@ window.LINK_STATUS = {
                                                                                                  "fails":  0,
                                                                                                  "kind":  "",
                                                                                                  "title":  "建築確認申請の経由について／三浦市",
-                                                                                                 "changed":  "2026-11-04",
+                                                                                                 "changed":  "2026-12-24",
                                                                                                  "why":  "body",
-                                                                                                 "hash":  "3D4E46DDD279B1A0"
+                                                                                                 "hash":  "977E65902A8A9B10"
                                                                                              },
                   "https://www.city.miura.kanagawa.jp/soshiki/toshikeikakuka/1/4/491.html#kyokai":  {
                                                                                                         "code":  "200",
@@ -4677,9 +4677,9 @@ window.LINK_STATUS = {
                                                                                                         "fails":  0,
                                                                                                         "kind":  "",
                                                                                                         "title":  "建築確認申請の経由について／三浦市",
-                                                                                                        "changed":  "2026-11-04",
+                                                                                                        "changed":  "2026-12-24",
                                                                                                         "why":  "body",
-                                                                                                        "hash":  "3D4E46DDD279B1A0"
+                                                                                                        "hash":  "977E65902A8A9B10"
                                                                                                     },
                   "https://www.city.miura.kanagawa.jp/soshiki/toshikeikakuka/1/4/491.html#kyotei":  {
                                                                                                         "code":  "200",
@@ -4687,9 +4687,9 @@ window.LINK_STATUS = {
                                                                                                         "fails":  0,
                                                                                                         "kind":  "",
                                                                                                         "title":  "建築確認申請の経由について／三浦市",
-                                                                                                        "changed":  "2026-11-04",
+                                                                                                        "changed":  "2026-12-24",
                                                                                                         "why":  "body",
-                                                                                                        "hash":  "3D4E46DDD279B1A0"
+                                                                                                        "hash":  "977E65902A8A9B10"
                                                                                                     },
                   "https://www.city.miura.kanagawa.jp/soshiki/toshikeikakuka/2/228.html":  {
                                                                                                "code":  "200",
@@ -5309,7 +5309,7 @@ window.LINK_STATUS = {
                                                                                                  "title":  "地区計画とは - 島田市公式ホームページ",
                                                                                                  "changed":  "2026-12-24",
                                                                                                  "why":  "body",
-                                                                                                 "hash":  "453F0C269AFFDB88"
+                                                                                                 "hash":  "4A4B92F71E630EB7"
                                                                                              },
                   "https://www.city.shimada.shizuoka.jp/gyosei-docs/kaihatukoui.html":  {
                                                                                             "code":  "200",
@@ -5329,7 +5329,7 @@ window.LINK_STATUS = {
                                                                                                "title":  "都市計画施設上の建築に係る許可について（都市計画法第53条関係） - 島田市公式ホームページ",
                                                                                                "changed":  "2026-12-24",
                                                                                                "why":  "body",
-                                                                                               "hash":  "9B333DC4CBD320A0"
+                                                                                               "hash":  "14F02C9FF54BE5F8"
                                                                                            },
                   "https://www.city.shimada.shizuoka.jp/kurashi-docs/c222.html":  {
                                                                                       "code":  "200",
@@ -5339,7 +5339,7 @@ window.LINK_STATUS = {
                                                                                       "title":  "島田市内で工事をする水道工事店へのおしらせ - 島田市公式ホームページ",
                                                                                       "changed":  "2026-12-24",
                                                                                       "why":  "body",
-                                                                                      "hash":  "2D8C0D98D68F06F5"
+                                                                                      "hash":  "98416AF1ACFDEF9F"
                                                                                   },
                   "https://www.city.shimada.shizuoka.jp/kurashi-docs/haisuisetubi.html":  {
                                                                                               "code":  "200",
@@ -5349,7 +5349,7 @@ window.LINK_STATUS = {
                                                                                               "title":  "排水設備のしくみ - 島田市公式ホームページ",
                                                                                               "changed":  "2026-12-24",
                                                                                               "why":  "body",
-                                                                                              "hash":  "FF40F5C45E73D8D3"
+                                                                                              "hash":  "5A0D76E1948A0924"
                                                                                           },
                   "https://www.city.shimoda.shizuoka.jp/category/020200gesuidou/110344.html":  {
                                                                                                    "code":  "200",
@@ -5387,9 +5387,9 @@ window.LINK_STATUS = {
                                                                                                            "fails":  0,
                                                                                                            "kind":  "",
                                                                                                            "title":  "下田市役所 各課のご案内 | 下田市",
-                                                                                                           "changed":  "",
-                                                                                                           "why":  "",
-                                                                                                           "hash":  "B588B0A017A8A262"
+                                                                                                           "changed":  "2026-12-24",
+                                                                                                           "why":  "body",
+                                                                                                           "hash":  "57DBAF141B8C70E2"
                                                                                                        },
                   "https://www.city.shizuoka.lg.jp/000_004562.html":  {
                                                                           "code":  "200",
@@ -6124,7 +6124,7 @@ window.LINK_STATUS = {
                   "https://www.city.yamato.lg.jp/gyosei/soshik/20/yokuarushitsumon_kaitoshu/12606.html":  {
                                                                                                               "code":  "404",
                                                                                                               "at":  "2026-12-24",
-                                                                                                              "fails":  3,
+                                                                                                              "fails":  4,
                                                                                                               "kind":  "",
                                                                                                               "title":  "都市計画の制限（用途地域など）について知りたいのですが、どうすればよいですか。／大和市",
                                                                                                               "changed":  "",
@@ -6369,7 +6369,7 @@ window.LINK_STATUS = {
                                                                                                     "title":  "給水装置工事 横浜市",
                                                                                                     "changed":  "2026-12-24",
                                                                                                     "why":  "body",
-                                                                                                    "hash":  "7C469695DC00122C"
+                                                                                                    "hash":  "824F7B93D05CE7D1"
                                                                                                 },
                   "https://www.city.yokohama.lg.jp/faq/kukyoku/kenchiku/kenchiku-bosai/20211013170048243.html":  {
                                                                                                                      "code":  "200",
@@ -7227,9 +7227,9 @@ window.LINK_STATUS = {
                                                                                       "fails":  0,
                                                                                       "kind":  "",
                                                                                       "title":  "神奈川県の中間検査について - 神奈川県ホームページ",
-                                                                                      "changed":  "",
-                                                                                      "why":  "",
-                                                                                      "hash":  "5DC53B1FCC6A931C"
+                                                                                      "changed":  "2026-12-24",
+                                                                                      "why":  "body",
+                                                                                      "hash":  "049A46C13D0A9A58"
                                                                                   },
                   "https://www.pref.kanagawa.jp/docs/e8z/faq/p3367.html":  {
                                                                                "code":  "200",
@@ -7679,7 +7679,7 @@ window.LINK_STATUS = {
                                                                                                    "title":  "山梨県／横川他4河川の「特定都市河川」及び「特定都市河川流域」の指定について",
                                                                                                    "changed":  "2026-12-24",
                                                                                                    "why":  "body",
-                                                                                                   "hash":  "64ABE5C462E1473D"
+                                                                                                   "hash":  "8E60C883E3C1B62C"
                                                                                                },
                   "https://www.pref.yamanashi.jp/chisui/ryuikichisui/usuishintousogaikoui_kyokashinsei.html":  {
                                                                                                                    "code":  "200",
@@ -7689,7 +7689,7 @@ window.LINK_STATUS = {
                                                                                                                    "title":  "山梨県／特定都市河川に係る雨水浸透阻害行為の許可申請について",
                                                                                                                    "changed":  "2026-12-24",
                                                                                                                    "why":  "body",
-                                                                                                                   "hash":  "139364CA3EBD140F"
+                                                                                                                   "hash":  "21F573AEFF5212E0"
                                                                                                                },
                   "https://www.pref.yamanashi.jp/documents/113481/202511takken_seigen_ichiran.pdf":  {
                                                                                                          "code":  "200",
@@ -7737,9 +7737,9 @@ window.LINK_STATUS = {
                                                                                    "fails":  0,
                                                                                    "kind":  "",
                                                                                    "title":  "山梨県／下水道事業実施市町村連絡先",
-                                                                                   "changed":  "2026-10-26",
+                                                                                   "changed":  "2026-12-24",
                                                                                    "why":  "body",
-                                                                                   "hash":  "F88A2597F23844D1"
+                                                                                   "hash":  "BD2D8C56B5FED31D"
                                                                                },
                   "https://www.pref.yamanashi.jp/jogesuido/78616666379.html":  {
                                                                                    "code":  "200",
@@ -8274,7 +8274,7 @@ window.LINK_STATUS = {
                   "https://www.town.hayama.lg.jp/chousei/keikaku/3/5667.html":  {
                                                                                     "code":  "404",
                                                                                     "at":  "2026-12-24",
-                                                                                    "fails":  43,
+                                                                                    "fails":  44,
                                                                                     "kind":  "",
                                                                                     "title":  "葉山町まちづくり条例／葉山町",
                                                                                     "changed":  "",
@@ -8614,7 +8614,7 @@ window.LINK_STATUS = {
                   "https://www.town.manazuru.kanagawa.jp/soshiki/toshikiban/jogesuidokanri/1561.html":  {
                                                                                                             "code":  "404",
                                                                                                             "at":  "2026-12-24",
-                                                                                                            "fails":  2,
+                                                                                                            "fails":  3,
                                                                                                             "kind":  "",
                                                                                                             "title":  "下水道への接続をお願いします／真鶴町",
                                                                                                             "changed":  "",
@@ -8624,7 +8624,7 @@ window.LINK_STATUS = {
                   "https://www.town.manazuru.kanagawa.jp/soshiki/toshikiban/jogesuidokanri/58.html":  {
                                                                                                           "code":  "404",
                                                                                                           "at":  "2026-12-24",
-                                                                                                          "fails":  2,
+                                                                                                          "fails":  3,
                                                                                                           "kind":  "",
                                                                                                           "title":  "給水工事は指定工事店で／真鶴町",
                                                                                                           "changed":  "",
@@ -8717,9 +8717,9 @@ window.LINK_STATUS = {
                                                                                            "fails":  0,
                                                                                            "kind":  "",
                                                                                            "title":  "地域整備課 | 南伊豆町ホームページ",
-                                                                                           "changed":  "2026-11-11",
+                                                                                           "changed":  "2026-12-24",
                                                                                            "why":  "body",
-                                                                                           "hash":  "55FF2C1E91423CC6"
+                                                                                           "hash":  "D9D5C9D4EFB07F3F"
                                                                                        },
                   "https://www.town.minobu.lg.jp/page/1164.html":  {
                                                                        "code":  "200",
